@@ -11,4 +11,4 @@ https://www.lucidchart.com/invitations/accept/1a13163c-5a57-4414-903d-ce28a6abd6
 
 # Mockups
 Student Home
-[[/images/student_home.png]]
+[[images/student_home.png]]
