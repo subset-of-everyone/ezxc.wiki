@@ -8,3 +8,7 @@ https://www.lucidchart.com/documents/edit/001e2625-60e2-442c-b001-c8e893f7c371?s
 
 # Site Map (list of pages to create)
 https://www.lucidchart.com/invitations/accept/1a13163c-5a57-4414-903d-ce28a6abd634
+
+# Mockups
+Student Home
+/Users/davin/Desktop/Student Home.png
