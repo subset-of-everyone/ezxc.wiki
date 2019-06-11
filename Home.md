@@ -11,7 +11,7 @@ https://www.lucidchart.com/invitations/accept/1a13163c-5a57-4414-903d-ce28a6abd6
 
 # Mockups
 Student Home
-![student_home](../blob/master/app/ezxc.wiki/images/student_home.png)
+![student_home](app/ezxc.wiki/images/student_home.png)
 
 Instructor Home
-![instructor_home](../blob/master/app/ezxc.wiki/images/instructor_home.png)
+![instructor_home](app/ezxc.wiki/images/instructor_home.png)
