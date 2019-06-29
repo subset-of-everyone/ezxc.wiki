@@ -13,8 +13,23 @@ https://www.lucidchart.com/invitations/accept/1a13163c-5a57-4414-903d-ce28a6abd6
 Landing
 ![landing](../blob/master/app/ezxc.wiki/images/landing.png?raw=true)
 
+Student Sign-up
+![sign_up_student](../blob/master/app/ezxc.wiki/images/sign_up_student.png?raw=true)
+
+Instructor Sign-up
+![sign_up_instructor](../blob/master/app/ezxc.wiki/images/sign_up_instructor.png?raw=true)
+
+Sign-in
+![sign_in](../blob/master/app/ezxc.wiki/images/sign_in.png?raw=true)
+
+Student Edit Account
+![edit_account_student](../blob/master/app/ezxc.wiki/images/edit_account_student.png?raw=true)
+
+Instructor Edit Account
+![edit_account_instructor](../blob/master/app/ezxc.wiki/images/edit_account_instructor.png?raw=true)
+
 Student Home
-![student_home](../blob/master/app/ezxc.wiki/images/student_home.png?raw=true)
+![home_student](../blob/master/app/ezxc.wiki/images/home_student.png?raw=true)
 
 Instructor Home
-![instructor_home](../blob/master/app/ezxc.wiki/images/instructor_home.png?raw=true)
+![home_instructor](../blob/master/app/ezxc.wiki/images/home_instructor.png?raw=true)
