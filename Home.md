@@ -10,6 +10,9 @@ https://www.lucidchart.com/documents/edit/001e2625-60e2-442c-b001-c8e893f7c371?s
 https://www.lucidchart.com/invitations/accept/1a13163c-5a57-4414-903d-ce28a6abd634
 
 # Mockups
+Landing
+![landing](../blob/master/app/ezxc.wiki/images/landing.png?raw=true)
+
 Student Home
 ![student_home](../blob/master/app/ezxc.wiki/images/student_home.png?raw=true)
 
