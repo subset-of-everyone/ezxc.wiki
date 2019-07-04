@@ -33,3 +33,6 @@ Student Home
 
 Instructor Home
 ![home_instructor](../blob/master/app/ezxc.wiki/images/home_instructor.png?raw=true)
+
+Create Form
+![create_form](../blob/master/app/ezxc.wiki/images/create_form.png?raw=true)
