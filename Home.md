@@ -34,5 +34,20 @@ Student Home
 Instructor Home
 ![home_instructor](../blob/master/app/ezxc.wiki/images/home_instructor.png?raw=true)
 
+Create Course
+![create_course](../blob/master/app/ezxc.wiki/images/create_course.png?raw=true)
+
+View Course
+![view_course](../blob/master/app/ezxc.wiki/images/view_course.png?raw=true)
+
+View Section
+![view_section](../blob/master/app/ezxc.wiki/images/view_section.png?raw=true)
+
 Create Form
 ![create_form](../blob/master/app/ezxc.wiki/images/create_form.png?raw=true)
+
+View Form
+![view_form](../blob/master/app/ezxc.wiki/images/view_form.png?raw=true)
+
+
+
